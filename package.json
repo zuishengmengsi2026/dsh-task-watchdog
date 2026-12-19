@@ -1,0 +1,48 @@
+{
+  "name": "dsh-task-watchdog",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hard timeout for stuck AI turns: block runaway tool calls and force the model to wrap up when a turn exceeds its time or tool-call budget.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "timeout",
+    "watchdog",
+    "watchdog-timer"
+  ],
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "test"
+  ],
+  "scripts": {
+    "test": "node test/selftest.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zuishengmengsi2026/dsh-task-watchdog.git"
+  },
+  "author": "dsh-task-watchdog contributors"
+}

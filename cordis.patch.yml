@@ -1,0 +1,5 @@
+- insert:
+    - id: task-watchdog
+      name: dsh-task-watchdog
+      config:
+        enabled: true

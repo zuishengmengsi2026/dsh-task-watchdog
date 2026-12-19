@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8a94a6"/>
+    </marker>
+    <marker id="tick" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L7,3 z" fill="#3aa675"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="300" fill="none"/>
+
+  <!-- left: runaway loop -->
+  <rect x="32" y="58" width="230" height="180" rx="18" fill="#fdecec" stroke="#e0a0a0" stroke-width="2"/>
+  <path d="M147 92 a40 40 0 1 1 -38 50" fill="none" stroke="#d9605f" stroke-width="7" stroke-linecap="round" marker-end="url(#tick)"/>
+  <path d="M147 92 l-4 -12 l16 4 z" fill="#d9605f"/>
+  <rect x="126" y="128" width="44" height="34" rx="6" fill="#fff" stroke="#d9605f" stroke-width="3"/>
+  <path d="M134 138 h28 M134 146 h28 M134 154 h18" stroke="#d9605f" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="147" cy="200" r="15" fill="none" stroke="#d9605f" stroke-width="3"/>
+  <path d="M147 200 v-9 M147 200 l7 4" stroke="#d9605f" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- middle arrow -->
+  <line x1="278" y1="148" x2="360" y2="148" stroke="#8a94a6" stroke-width="5" marker-end="url(#arrow)"/>
+
+  <!-- right: wrapped up -->
+  <rect x="378" y="58" width="230" height="180" rx="18" fill="#eaf6ef" stroke="#9ecdb2" stroke-width="2"/>
+  <rect x="410" y="88" width="118" height="130" rx="10" fill="#fff" stroke="#3aa675" stroke-width="3"/>
+  <path d="M428 114 h82 M428 132 h82 M428 150 h64 M428 168 h74" stroke="#3aa675" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="524" cy="198" r="26" fill="#3aa675"/>
+  <path d="M513 198 l8 8 l15 -17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Task watchdog",
+    "description": "A hard brake for every turn: the expected line (default 2 min) checks how relevant the tools are to the task and nudges a weak turn to wrap up without blocking tools; the hard line (default 8 min) or repeated spinning forces wrap-up and blocks further tool calls, then aborts the turn if it still will not stop. Adjust time limits, extension and relevance in the plugin settings. Local keyword comparison only — no extra model calls, no cost.",
+    "detail": "docs/DETAIL.md"
+  }
+}
