@@ -1,6 +1,6 @@
 {
   "name": "dsh-task-watchdog",
-  "version": "1.0.0",
+  "version": "1.0.17",
   "type": "module",
   "description": "Hard timeout for stuck AI turns: block runaway tool calls and force the model to wrap up when a turn exceeds its time or tool-call budget.",
   "keywords": [
