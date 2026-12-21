@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Task watchdog",
-    "description": "A hard brake for every turn: the expected line (default 2 min) checks how relevant the tools are to the task and nudges a weak turn to wrap up without blocking tools; the hard line (default 8 min) or repeated spinning forces wrap-up and blocks further tool calls, then aborts the turn if it still will not stop. Adjust time limits, extension and relevance in the plugin settings. Local keyword comparison only — no extra model calls, no cost.",
+    "description": "A watchdog for every turn: at minute 2 it checks whether the model is doing real work — relevant tools with real progress, or waiting on a subagent/background job, extend by one minute (2→3→4…, up to 8 times by default); suspicious turns only get a reminder without blocking tools; only a hard loop or idle tool-call pile-up forces wrap-up. It never cancels the session. Extension notices are throttled so long tasks are not spammed. Adjust the first check, extension step and relevance threshold in the plugin settings. Local keyword comparison only — no extra model calls, no cost.",
     "detail": "docs/DETAIL.md"
   }
 }
