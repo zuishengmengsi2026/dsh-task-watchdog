@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Task watchdog",
-    "description": "A watchdog for every turn: at minute 2 it checks whether the model is doing real work — relevant tools with real progress, or waiting on a subagent/background job, extend by one minute (2→3→4…, up to 8 times by default); suspicious turns only get a reminder without blocking tools; only a hard loop or idle tool-call pile-up forces wrap-up. It never cancels the session. Extension notices are throttled so long tasks are not spammed. Adjust the first check, extension step and relevance threshold in the plugin settings. Local keyword comparison only — no extra model calls, no cost.",
+    "description": "A per-turn watchdog for DSH: first check by scene and task length — daily 1/3/7 min, dev 3/10/30 min; extend while the model shows real progress or is waiting on a subagent; suspicious turns get a reminder only, without blocking tools; only hard-loop evidence forces wrap-up and blocks further tool calls. It never cancels the session. Reminders go through the system-prompt channel, not chat bubbles. Local keyword comparison only — no extra model calls, no cost.",
     "detail": "docs/DETAIL.md"
   }
 }
